@@ -35,10 +35,16 @@ ENV/
 *.swp
 *.swo
 
-# Data files
-data/raw/*.csv
-data/processed/*.csv
-*.parquet
+# Data files (commented out - need CSVs for Streamlit Cloud)
+# data/raw/*.csv
+# data/processed/*.csv
+# *.parquet
+
+# Keep processed forecasts for dashboard
+!data/processed/demand_forecasts_30days.csv
+!data/processed/procurement_recommendations.csv
+!data/processed/model_metrics.csv
+!data/processed/feature_importance.csv
 
 # Jupyter Notebook
 .ipynb_checkpoints
@@ -47,3 +53,6 @@ data/processed/*.csv
 # OS
 .DS_Store
 Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml

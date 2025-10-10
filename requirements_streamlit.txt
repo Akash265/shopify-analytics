@@ -1,0 +1,14 @@
+# Streamlit Cloud Deployment Requirements
+# Minimal dependencies for dashboard only
+
+# Core Dashboard
+streamlit>=1.50.0
+pandas>=2.0.0
+numpy>=1.23.0
+plotly>=5.20.0
+
+# Data Processing (for loading CSVs)
+python-dateutil>=2.8.2
+
+# No ML training dependencies needed for dashboard
+# (Models and forecasts are pre-generated and stored as CSV files)
