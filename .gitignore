@@ -19,54 +19,31 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
-MANIFEST
 
 # Virtual Environment
 venv/
 env/
 ENV/
-.venv
+
+# Environment variables
+.env
+.env.local
 
 # IDE
 .vscode/
 .idea/
 *.swp
 *.swo
-*~
-.DS_Store
 
-# Testing
-.coverage
-.pytest_cache/
-htmlcov/
-.tox/
-.hypothesis/
+# Data files
+data/raw/*.csv
+data/processed/*.csv
+*.parquet
 
 # Jupyter Notebook
 .ipynb_checkpoints
-*.ipynb
-
-# Environment variables
-.env
-.env.local
-.env.*.local
-
-# Data files (except sample data)
-data/raw/*
-data/processed/*
-data/reports/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
-!data/reports/.gitkeep
-
-# Logs
-*.log
-logs/
-
-# Database
-*.db
-*.sqlite
-*.sqlite3
+*.ipynb_checkpoints/
 
 # OS
+.DS_Store
 Thumbs.db

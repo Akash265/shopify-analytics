@@ -1,11 +1,11 @@
 {
   "permissions": {
     "allow": [
-      "Bash(tree:*)",
-      "Bash(ls:*)",
-      "Bash(git init:*)",
-      "Bash(git add:*)",
-      "Bash(git commit:*)"
+      "Bash(mkdir:*)",
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(chmod:*)",
+      "Bash(timeout 10 streamlit run streamlit_app.py --server.headless true)"
     ],
     "deny": [],
     "ask": []
