@@ -1,43 +1,14 @@
-# Shopify API
-shopify-api
-requests==2.31.0
+# Streamlit Cloud Deployment Requirements
+# Minimal dependencies for dashboard only
 
-# Data Processing
-pandas==2.1.4
-numpy==1.26.2
-
-# Environment Management
-python-dotenv==1.0.0
-
-# Data Visualization
-matplotlib==3.8.2
-seaborn==0.13.0
-plotly
-
-# FastAPI (for future API development)
-fastapi==0.109.0
-uvicorn[standard]==0.27.0
-pydantic==2.5.3
-
-# Database (optional)
-sqlalchemy==2.0.25
-psycopg2-binary==2.9.9
-
-# Analytics & ML
-scikit-learn==1.4.0
-scipy==1.11.4
-
-# Excel support
-openpyxl==3.1.2
-
-# Development tools
-pytest==7.4.4
-black==24.1.1
-flake8==7.0.0
-
-# Jupyter for exploratory analysis
-jupyter==1.0.0
-ipykernel==6.28.0
-
-# Streamlit Dashboard
+# Core Dashboard
 streamlit>=1.50.0
+pandas>=2.0.0
+numpy>=1.23.0
+plotly>=5.20.0
+
+# Data Processing (for loading CSVs)
+python-dateutil>=2.8.2
+
+# No ML training dependencies needed for dashboard
+# (Models and forecasts are pre-generated and stored as CSV files)
