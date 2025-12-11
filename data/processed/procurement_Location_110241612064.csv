@@ -1,0 +1,7 @@
+sku,location,Total_30day_Demand,Avg_Daily_Demand,Peak_Daily_Demand,Std_Demand,Safety_Stock,Lead_Time_Buffer,Recommended_Order_Qty,Urgency_Score,Priority_Rank,Demand_Category
+SSU-001,Location-110241612064,415.28,13.84,16.59,1.72,2.58,96.88,515,11.92,3,High
+TT-SW-001,Location-110241612064,240.59,8.02,13.55,3.1,4.65,56.14,301,8.15,29,Medium
+PCT-001,Location-110241612064,186.44,6.21,8.18,1.06,1.59,43.47,232,5.59,38,Medium
+PCT-0027,Location-110241612064,96.17,3.21,4.25,0.85,1.275,22.47,120,2.93,58,Low
+PP-WC-001,Location-110241612064,60.05,2.0,2.72,0.54,0.81,14.0,75,1.87,68,Low
+SSU-004,Location-110241612064,55.16,1.84,3.09,0.9,1.35,12.88,69,1.94,72,Low

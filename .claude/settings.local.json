@@ -5,9 +5,30 @@
       "Bash(python:*)",
       "Bash(pip install:*)",
       "Bash(chmod:*)",
-      "Bash(timeout 10 streamlit run streamlit_app.py --server.headless true)"
+      "Bash(timeout 10 streamlit run streamlit_app.py --server.headless true)",
+      "Bash(cat:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(source venv/bin/activate)",
+      "Bash(ps:*)",
+      "Bash(timeout 30 tail:*)",
+      "Bash(top:*)",
+      "WebFetch(domain:shopify.dev)",
+      "Bash(ls:*)",
+      "Bash(tree:*)",
+      "Bash(wc:*)",
+      "Bash(grep:*)",
+      "Bash(find:*)",
+      "Bash(du -sh:*)",
+      "Bash(python3 -m py_compile:*)",
+      "Bash(git checkout:*)"
     ],
     "deny": [],
     "ask": []
-  }
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "shopify-dev-mcp"
+  ]
 }

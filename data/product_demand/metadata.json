@@ -1,0 +1,82 @@
+{
+  "total_products": 280,
+  "total_categories": 32,
+  "total_days": 695,
+  "date_range": {
+    "start": "2016-10-04",
+    "end": "2018-08-29"
+  },
+  "splits": {
+    "train": {
+      "records": 136080,
+      "products": 280
+    },
+    "val": {
+      "records": 29120,
+      "products": 280
+    },
+    "test": {
+      "records": 29400,
+      "products": 280
+    }
+  },
+  "target_variable": "demand_quantity",
+  "features": [
+    "date",
+    "product_id",
+    "demand_quantity",
+    "category",
+    "weight_g",
+    "length_cm",
+    "height_cm",
+    "width_cm",
+    "photos_qty",
+    "name_length",
+    "avg_price",
+    "std_price",
+    "min_price",
+    "max_price",
+    "avg_freight",
+    "avg_review",
+    "avg_delivery_time",
+    "avg_delivery_delay",
+    "pct_same_state",
+    "unique_customers",
+    "unique_sellers",
+    "product_avg_demand",
+    "product_std_demand",
+    "product_total_demand",
+    "product_avg_price",
+    "product_category",
+    "year",
+    "month",
+    "quarter",
+    "day_of_week",
+    "day_of_month",
+    "week_of_year",
+    "is_weekend",
+    "is_month_start",
+    "is_month_end",
+    "day_of_week_sin",
+    "day_of_week_cos",
+    "month_sin",
+    "month_cos",
+    "demand_lag_1",
+    "demand_lag_7",
+    "demand_lag_14",
+    "demand_lag_28",
+    "demand_rolling_mean_7",
+    "demand_rolling_std_7",
+    "demand_rolling_max_7",
+    "demand_rolling_mean_14",
+    "demand_rolling_std_14",
+    "demand_rolling_max_14",
+    "demand_rolling_mean_28",
+    "demand_rolling_std_28",
+    "demand_rolling_max_28",
+    "demand_ema_7",
+    "demand_ema_14",
+    "category_daily_demand",
+    "category_demand_rolling_7"
+  ]
+}

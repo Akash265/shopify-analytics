@@ -1,0 +1,5 @@
+location_id,location_name,is_active,fulfills_online
+gid://shopify/Location/110241612064,Bangalore Location,True,True
+gid://shopify/Location/110241644832,Chennai Location,True,True
+gid://shopify/Location/110241251616,Delhi Warehouse,True,True
+gid://shopify/Location/110241415456,Mumbai Distribution Center,True,True

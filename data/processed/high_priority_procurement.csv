@@ -1,0 +1,21 @@
+Priority_Rank,sku,location,Total_30day_Demand,Avg_Daily_Demand,Recommended_Order_Qty
+1,WEP-003,Main Warehouse,481.84,16.06,598
+2,PCT-0011,Main Warehouse,438.18,14.61,543
+3,SSU-001,Location-110241612064,415.28,13.84,515
+4,PCT-004,Main Warehouse,386.51,12.88,479
+5,WEP-001,Main Warehouse,382.22,12.74,474
+6,PCT-003,Main Warehouse,380.61,12.69,473
+7,TPX1-256-BLK,Main Warehouse,375.35,12.51,467
+8,PCT-0024,Main Warehouse,370.32,12.34,460
+9,NSP-003,Main Warehouse,368.98,12.3,460
+10,PCP-003,Main Warehouse,366.57,12.22,454
+11,WJM-001,Main Warehouse,361.88,12.06,449
+12,SSU-005,Main Warehouse,347.9,11.6,431
+13,STP-004,Main Warehouse,345.62,11.52,430
+14,AF-PRO-001,Main Warehouse,331.75,11.06,413
+15,PCT-0027,Main Warehouse,321.92,10.73,397
+16,PCP-002,Main Warehouse,321.02,10.7,398
+17,PCT-0023,Main Warehouse,319.71,10.66,396
+18,PCT-006,Main Warehouse,315.31,10.51,391
+19,PCT-0018,Main Warehouse,314.11,10.47,391
+20,PCT-0017,Main Warehouse,307.45,10.25,381

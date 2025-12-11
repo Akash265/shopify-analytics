@@ -1,0 +1,2 @@
+sku,location,Total_30day_Demand,Avg_Daily_Demand,Peak_Daily_Demand,Std_Demand,Safety_Stock,Lead_Time_Buffer,Recommended_Order_Qty,Urgency_Score,Priority_Rank,Demand_Category
+STP-003,Location-110241415456,214.65,7.16,9.75,1.5,2.25,50.120000000000005,267,6.55,32,Medium
